@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Portfólio Front-End | Bruno Silva</title>
+    <meta name="description" content="Transformo ideias em experiências digitais de alta performance. Especialista em Landing Pages, React, Tailwind e Motion Design.">
+    <meta name="author" content="Bruno Silva">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bruno Silva | Portfólio Front-End">
+    <meta property="og:description" content="Desenvolvedor Front-End especializado em interfaces de alta performance.">
+    <meta property="og:image" content="img/profile.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <link href="./style.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        /* Estes estilos auxiliares mantêm-se aqui ou podem ir para o input.css */
+    </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <nav class="fixed top-0 left-0 w-full z-50 px-6 md:px-24 py-6 flex justify-between items-center border-b border-white/5 bg-black/20 backdrop-blur-md transition-all duration-300">
+                <a href="#home" class="text-xl font-bold tracking-tighter hover:text-gray-300 cursor-pointer transition-colors">
+                    Bruno<span class="text-gray-500">Silva</span>.
+                </a>
+
+                <a href="https://wa.me/5519987053967?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" class="hidden md:flex items-center gap-2 px-5 py-2 rounded-full border border-white/10 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 group">
+                    Vamos conversar
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:scale-110 transition-transform">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                </a>
+            </nav>
+
+            <header id="home" class="min-h-screen w-full grid grid-cols-1 lg:grid-cols-2 items-center px-6 md:px-24 pt-20 relative z-10">
+                
+                <div class="max-w-5xl order-2 lg:order-1 relative z-20">
+                    <p class="text-gray-400 text-sm md:text-base mb-6 uppercase tracking-[0.2em] reveal-text">
+                        Front-End Developer & UI Designer
+                    </p>
+                    
+                    <h1 class="text-5xl md:text-7xl xl:text-8xl font-bold leading-[1.1] mb-8 reveal-block opacity-0">
+                        TRANSFORMO SUAS<br class="hidden lg:block"> 
+                        IDEIAS EM LANDING<br class="hidden lg:block"> 
+                        PAGES DE <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">ALTA<br class="hidden lg:block"> PERFORMANCE.</span>
+                    </h1>
+
+                    <div class="max-w-xl reveal-text">
+                        <p class="text-gray-400 text-lg md:text-xl leading-relaxed border-l-2 border-white/20 pl-6">
+                            Código limpo com <strong>Tailwind CSS</strong>, animações fluidas e foco&nbsp;total em conversão.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 relative flex justify-center lg:justify-end items-center h-full reveal-img">
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-gray-800 rounded-full blur-[100px] opacity-40"></div>
+                    <div class="relative w-full max-w-md aspect-[3/4] overflow-hidden rounded-2xl group">
+                        <img src="img/profile.jpg" alt="Foto do Desenvolvedor" class="w-full h-full object-cover grayscale transition-all duration-700 ease-out group-hover:grayscale-0 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute inset-0 border border-white/10 rounded-2xl pointer-events-none"></div>
+                    </div>
+                </div>
+                
+            </header>
+
+            <section id="projetos" class="py-32 px-6 md:px-24 w-full bg-[#0a0a0a]">
+                
+                <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-20 border-b border-gray-800 pb-4 reveal-text">
+                    Projetos Selecionados
+                </h2>
+
+                <article class="project-card mb-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 relative group">
+                        <div class="relative w-full rounded-xl bg-gray-800/30 border border-white/5 p-4 md:p-6 backdrop-blur-sm transition-all duration-500 hover:border-white/20">
+                            <div class="image-wrapper rounded-md shadow-2xl relative z-10">
+                                <img src="img/projeto1-desktop.png" alt="Clima Ação Desktop" class="parallax-img w-full h-auto block">
+                            </div>
+                            <div class="absolute -bottom-4 -right-2 md:-bottom-8 md:-right-4 w-[28%] z-20">
+                                <div class="bg-gray-900 rounded-[2rem] border-[6px] md:border-[10px] border-gray-900 shadow-2xl overflow-hidden transform transition-transform duration-500 group-hover:-translate-y-2">
+                                    <img src="img/projeto1-mobile.jpeg" class="w-full h-auto rounded-[1.5rem]" alt="Clima Ação Mobile">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-col justify-center">
+                        <div class="flex flex-wrap gap-2 mb-6 reveal-text">
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#Tailwind</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#HTML</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#CSS</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#JavaScript</span>
+                        </div>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-4 text-white reveal-text">Clima Ação</h3>
+                        <p class="text-gray-400 text-lg mb-8 leading-relaxed reveal-text">
+                            Este projeto é uma landing page completa, desenvolvida para apresentar de forma clara e impactante os objetivos e áreas de atuação da ONG. O site é totalmente responsivo e inclui diversas seções interativas.
+                        </p>
+                        <div class="flex gap-4 reveal-text">
+                            <a href="https://climaacao.netlify.app/" target="_blank" class="bg-white text-black px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-gray-200 transition-all duration-300 hover:-translate-y-1">Ver Site Ao Vivo</a>
+                            <a href="https://github.com/Brunoprx/climabot-site" target="_blank" class="flex items-center gap-2 border border-white/30 text-white px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-white/10 hover:border-white transition-all duration-300 hover:-translate-y-1">Ver Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card mb-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 flex flex-col justify-center order-2 lg:order-1">
+                        <div class="flex flex-wrap gap-2 mb-6 reveal-text">
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#HTML</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#CSS</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#JavaScript</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#GSAP</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#LENIS</span>
+                        </div>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-4 text-white reveal-text">AETHERIS</h3>
+                        <p class="text-gray-400 text-lg mb-8 leading-relaxed reveal-text">
+                            Uma experiência web imersiva que visualiza dados do sistema solar e exploração espacial profunda, desenhada com estética "Sci-Fi Editorial".
+                        </p>
+                        <div class="flex gap-4 reveal-text">
+                            <a href="https://aetheris-woad.vercel.app/" target="_blank" class="bg-white text-black px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-gray-200 transition-all duration-300 hover:-translate-y-1">Ver Site Ao Vivo</a>
+                            <a href="https://github.com/Brunoprx/AETHERIS/tree/main" target="_blank" class="flex items-center gap-2 border border-white/30 text-white px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-white/10 hover:border-white transition-all duration-300 hover:-translate-y-1">Ver Código</a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 relative group order-1 lg:order-2">
+                        <div class="relative w-full rounded-xl bg-gray-800/30 border border-white/5 p-4 md:p-6 backdrop-blur-sm transition-all duration-500 hover:border-white/20">
+                            <div class="image-wrapper rounded-md shadow-2xl relative z-10">
+                                <img src="img/projeto2-desktop.png" alt="AETHERIS Desktop" class="parallax-img w-full h-auto block">
+                            </div>
+                            <div class="absolute -bottom-4 -left-2 md:-bottom-8 md:-left-4 w-[28%] z-20">
+                                <div class="bg-gray-900 rounded-[2rem] border-[6px] md:border-[10px] border-gray-900 shadow-2xl overflow-hidden transform transition-transform duration-500 group-hover:-translate-y-2">
+                                    <img src="img/projeto2-mobile.jpeg" class="w-full h-auto rounded-[1.5rem]" alt="AETHERIS Mobile">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card mb-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 relative group">
+                        <div class="relative w-full rounded-xl bg-gray-800/30 border border-white/5 p-4 md:p-6 backdrop-blur-sm transition-all duration-500 hover:border-white/20">
+                            <div class="image-wrapper rounded-md shadow-2xl relative z-10">
+                                <img src="img/projeto3-desktop.png" alt="AUDI Desktop" class="parallax-img w-full h-auto block">
+                            </div>
+                            <div class="absolute -bottom-4 -right-2 md:-bottom-8 md:-right-4 w-[28%] z-20">
+                                <div class="bg-gray-900 rounded-[2rem] border-[6px] md:border-[10px] border-gray-900 shadow-2xl overflow-hidden transform transition-transform duration-500 group-hover:-translate-y-2">
+                                    <img src="img/projeto3-mobile.jpeg" class="w-full h-auto rounded-[1.5rem]" alt="AUDI Mobile">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-col justify-center">
+                        <div class="flex flex-wrap gap-2 mb-6 reveal-text">
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#REACT</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#HTML</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#CSS</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#JavaScript</span>
+                            <span class="px-3 py-1 text-xs border border-white/20 rounded-full text-gray-300">#GSAP</span>
+                        </div>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-4 text-white reveal-text">AUDI</h3>
+                        <p class="text-gray-400 text-lg mb-8 leading-relaxed reveal-text">
+                            Recriação totalmente voltada a estudo pessoal da Landing Page Audi Brasil.
+                        </p>
+                        <div class="flex gap-4 reveal-text">
+                            <a href="https://audi-six.vercel.app/" target="_blank" class="bg-white text-black px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-gray-200 transition-all duration-300 hover:-translate-y-1">Ver Site Ao Vivo</a>
+                            <a href="https://github.com/Brunoprx/Audi" target="_blank" class="flex items-center gap-2 border border-white/30 text-white px-8 py-4 font-bold text-sm tracking-wide uppercase rounded-sm hover:bg-white/10 hover:border-white transition-all duration-300 hover:-translate-y-1">Ver Código</a>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <section id="sobre" class="py-32 px-6 md:px-24 border-t border-white/5 bg-[#080808]">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24">
+                    <div class="reveal-text">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-8">Sobre Mim</h2>
+                        <h3 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
+                            Mais do que código, crio <span class="text-gray-500">experiências digitais</span> que conectam marcas a pessoas.
+                        </h3>
+                        <div class="space-y-6 text-gray-400 text-lg leading-relaxed text-pretty break-words">
+                            <p>Minha jornada começou com a curiosidade de entender como as coisas funcionam na web. Hoje, combino a lógica do desenvolvimento <strong>Front-End</strong> com a estética do <strong>UI Design</strong> para entregar interfaces que não são apenas bonitas, mas funcionais e performáticas.</p>
+                            <p>Quando não estou no VS Code, estou provavelmente analisando designs no Awwwards ou estudando novas bibliotecas de animação para trazer mais vida à web.</p>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-8 reveal-text">Arsenal Tecnológico</h2>
+                        <div class="flex flex-wrap gap-3 reveal-text">
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">Core</span><span class="text-white font-medium">HTML5 & CSS3</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">JS</span><span class="text-white font-medium">JavaScript ES6+</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">React</span><span class="text-white font-medium">React.js</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">CSS</span><span class="text-white font-medium">Tailwind CSS</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">Motion</span><span class="text-white font-medium">GSAP</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">Scroll</span><span class="text-white font-medium">Lenis</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">Tools</span><span class="text-white font-medium">Git & GitHub</span>
+                            </div>
+                            <div class="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/40 hover:bg-white/10 transition-all duration-300 cursor-default flex items-center gap-3 group">
+                                <span class="text-[10px] uppercase font-bold text-gray-500 group-hover:text-gray-300 transition-colors">Design</span><span class="text-white font-medium">Figma</span>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-white/5 reveal-text">
+                            <p class="text-sm text-gray-500 italic">"Sempre aprendendo, sempre evoluindo."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="relative bg-[#050505] pt-24 pb-12 border-t border-white/5 overflow-hidden">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full text-center pointer-events-none select-none opacity-[0.03]">
+                    <span class="text-[15vw] font-bold text-white leading-none whitespace-nowrap">FALE COMIGO</span>
+                </div>
+                <div class="px-6 md:px-24 relative z-10">
+                    <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-12 pb-24 border-b border-white/5">
+                        <div class="w-full max-w-5xl reveal-text">
+                            <p class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-6">Contato</p>
+                            <h2 class="text-5xl md:text-6xl xl:text-7xl font-bold text-white tracking-tight leading-[1.1]" style="text-wrap: balance;">
+                                Tem uma ideia inovadora? <br class="hidden md:block">
+                                <span class="text-gray-600">Vamos construí-la.</span>
+                            </h2>
+                        </div>
+                        <div class="flex flex-col items-start lg:items-end gap-4 reveal-text">
+                            
+                            <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20uma%20ideia%20inovadora%20e%20gostaria%20de%20conversar." target="_blank" class="group relative inline-flex items-center justify-center px-8 py-5 bg-white text-black rounded-full overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0_0_40px_-10px_rgba(255,255,255,0.3)]">
+                                <div class="absolute inset-0 bg-gray-200 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out"></div>
+                                <span class="relative z-10 text-lg font-bold tracking-wide flex items-center gap-3">
+                                    Iniciar Projeto
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:rotate-12 transition-transform">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                    </svg>
+                                </span>
+                            </a>
+                            <span class="text-sm text-gray-500 italic">Resposta rápida garantida.</span>
+                        </div>
+                    </div>
+                    <div class="pt-12 grid grid-cols-1 md:grid-cols-12 gap-12">
+                        <div class="md:col-span-4 flex flex-col justify-between h-full">
+                            <div class="mb-6"><span class="text-xl font-bold text-white tracking-tighter">Bruno<span class="text-gray-600">Silva</span>.</span></div>
+                            <p class="text-gray-500 text-sm">Bruno Silva Dev.<br>Todos os direitos reservados.</p>
+                        </div>
+                        <div class="md:col-span-4">
+                            <h3 class="text-white font-bold mb-6">Menu</h3>
+                            <ul class="space-y-4">
+                                <li><a href="#home" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-white transition-colors"></span>Home</a></li>
+                                <li><a href="#projetos" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-white transition-colors"></span>Projetos</a></li>
+                                <li><a href="#sobre" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-white transition-colors"></span>Sobre Mim</a></li>
+                            </ul>
+                        </div>
+                        <div class="md:col-span-4">
+                            <h3 class="text-white font-bold mb-6">Social</h3>
+                            <div class="flex flex-wrap gap-4">
+                                <a href="#" class="px-4 py-2 rounded-full border border-white/10 text-gray-400 text-sm hover:bg-white hover:text-black hover:border-white transition-all duration-300">LinkedIn</a>
+                                <a href="#" class="px-4 py-2 rounded-full border border-white/10 text-gray-400 text-sm hover:bg-white hover:text-black hover:border-white transition-all duration-300">GitHub</a>
+                                <a href="#" class="px-4 py-2 rounded-full border border-white/10 text-gray-400 text-sm hover:bg-white hover:text-black hover:border-white transition-all duration-300">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20 pt-8 border-t border-white/5 flex justify-between items-center text-[10px] text-gray-600 uppercase tracking-widest">
+                        <span>Localização: Brasil</span>
+                        <span>Design & Code</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <script>
+        // 1. Iniciar Scroll Suave (Lenis)
+        const lenis = new Lenis({ 
+            duration: 1.2, 
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), 
+            smooth: true 
+        });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Script Genérico para todos os Links (Footer e Nav) funcionarem com Lenis
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                lenis.scrollTo(this.getAttribute('href'));
+            });
+        });
+
+        // 2. FOTO DE PERFIL
+        gsap.from(".reveal-img", {
+            opacity: 0,
+            y: 20,
+            duration: 1.5,
+            delay: 0.5,
+            ease: "power2.out",
+            clearProps: "all"
+        });
+
+        // 3. ANIMAÇÕES DE TÍTULO
+        gsap.utils.toArray('.reveal-block').forEach(element => {
+            gsap.fromTo(element, 
+                { y: 50, opacity: 0 },
+                {
+                    y: 0,
+                    opacity: 1,
+                    duration: 1.2,
+                    ease: "power3.out",
+                    scrollTrigger: { trigger: element, start: "top 85%" }
+                }
+            );
+        });
+
+        // 4. ANIMAÇÕES DE TEXTO
+        try {
+            document.querySelectorAll('.reveal-text').forEach(element => {
+                if(element.textContent.trim() !== "") {
+                    if (typeof SplitType === 'undefined') {
+                        element.style.opacity = 1;
+                        return;
+                    }
+                    const text = new SplitType(element, { types: 'lines, chars' });
+                    gsap.from(text.chars, {
+                        scrollTrigger: {
+                            trigger: element,
+                            start: "top 90%",
+                            toggleActions: "play none none reverse"
+                        },
+                        y: 50,
+                        opacity: 0,
+                        duration: 0.8,
+                        stagger: 0.01,
+                        ease: "power3.out"
+                    });
+                    gsap.set(element, { opacity: 1 });
+                }
+            });
+        } catch (error) {
+            console.log("Fallback de animação ativado.");
+            gsap.to('.reveal-text', { opacity: 1, duration: 0.5 });
+        }
+
+        // 5. IMAGENS DOS PROJETOS
+        document.querySelectorAll('.image-wrapper').forEach(wrapper => {
+            const img = wrapper.querySelector('.parallax-img');
+            gsap.to(wrapper, {
+                scrollTrigger: { trigger: wrapper, start: "top 85%" },
+                clipPath: "inset(0% 0 0 0)",
+                duration: 1.2,
+                ease: "power4.inOut"
+            });
+            if (img) {
+                gsap.fromTo(img, 
+                    { y: "-15%" }, 
+                    { y: "15%", scrollTrigger: { trigger: wrapper, start: "top bottom", end: "bottom top", scrub: true }, ease: "none" }
+                );
+            }
+        });
+    </script>
+</body>
+</html>
